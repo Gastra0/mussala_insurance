@@ -81,7 +81,7 @@ with recommendations for consultations and additional tests if needed.
   cohabitation at the same permanent address; biological and/or adopted dependent children — **up to 18
   years**, or **up to 26 years** for full-time students. The age limit does not apply to children who
   cannot live independently due to physical or mental disabilities. **Maximum age for inclusion — up to
-  75 years.**
+  65 years.**
 
 ---
 
