@@ -1,4 +1,4 @@
-import { INSURANCE_CONTENT as EMBEDDED_CONTENT } from "./content-data.js?v=20260629-embed";
+import { INSURANCE_CONTENT as EMBEDDED_CONTENT } from "./content-data.js?v=20261201-age65";
 
 const CONTENT_PATHS = {
   ua: "content/ua.md",
